@@ -51,7 +51,6 @@ manifest.webmanifest           Manifest de instalación
 scripts/validar-banco.mjs      Validación del contenido
 scripts/verificar-latex.mjs    Renderiza todas las fórmulas con KaTeX
 handsoff.md                    Traspaso técnico y estado del proyecto
-contextmp.md                   Contexto para abrir un agente en este directorio
 ```
 
 ## Uso local
@@ -95,7 +94,9 @@ La página [`tools/audit.html`](tools/audit.html) valida el banco en el navegado
 
 ## Publicación
 
-El sitio está pensado para servirse desde una rama `main`, carpeta raíz, en GitHub Pages. El repositorio local está en `~/Escritorio/PracticaMatesESO`; todavía no tiene remoto en GitHub.
+App publicada en GitHub Pages: <https://sergarb1.github.io/PracticaMatesESO/>
+
+Repositorio: <https://github.com/sergarb1/PracticaMatesESO> (rama `main`, carpeta raíz).
 
 ## Fuentes y criterios
 

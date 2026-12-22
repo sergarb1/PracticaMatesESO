@@ -9,8 +9,9 @@ Matemáticas de 1º a 4º de ESO. Es un proyecto hermano de **PAU Mates CV**
 (`sergarb1/PracticaMatesPAU`), con la misma base técnica, adaptado a los
 saberes básicos de la LOMLOE.
 
-Ubicación local: `~/Escritorio/PracticaMatesESO` (repositorio git local; sin
-remoto configurado en GitHub).
+Repositorio: <https://github.com/sergarb1/PracticaMatesESO>
+App publicada: <https://sergarb1.github.io/PracticaMatesESO/>
+Rama `main`, carpeta raíz, en GitHub Pages.
 
 ## Estado actual
 
@@ -81,8 +82,7 @@ remoto configurado en GitHub).
 - Generador del banco: se usó un script temporal en `/tmp/eso` (no está en el
   repositorio). Para trazabilidad, conviene crear en `scripts/` una herramienta
   de ampliación similar a las de PAU Mates CV.
-- Cuando el usuario cree el remoto en GitHub, publicar con GitHub Pages
-  (rama `main`, raíz) y actualizar `README.md`.
+- Repo creado y publicado en GitHub Pages (rama `main`, raíz).
 
 ## Reglas
 

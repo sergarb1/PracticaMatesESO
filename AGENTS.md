@@ -41,7 +41,6 @@ icons/                        iconos PNG/SVG
 scripts/validar-banco.mjs     comprobación del contenido
 scripts/verificar-latex.mjs   renderiza todas las fórmulas con KaTeX
 handsoff.md                   traspaso técnico y estado del proyecto
-contextmp.md                  contexto para abrir un agente en este directorio
 ```
 
 ## Estado de la app
