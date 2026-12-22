@@ -486,9 +486,9 @@
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
-          <div class="formula-flotante f1">$\frac{3}{4}+\frac{1}{6}$</div>
+          <div class="formula-flotante f1">$\\frac{3}{4}+\\frac{1}{6}$</div>
           <div class="formula-flotante f2">$x^2-5x+6=0$</div>
-          <div class="formula-flotante f3">$A=\pi r^2$</div>
+          <div class="formula-flotante f3">$A=\\pi r^2$</div>
           <div class="pi-grande">π</div>
           <div class="hero-sello">ESO<br><span>1º–4º</span></div>
         </div>
