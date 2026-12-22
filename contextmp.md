@@ -254,9 +254,11 @@ Por nivel de dificultad: 1eso 23/16/5 · 2eso 17/25/7 · 3eso 10/30/10 ·
 - `node scripts/verificar-latex.mjs` → `Fórmulas comprobadas: 2071 · errores: 0`.
 - `node --check` correcto en `js/app.js`, `js/formulas.js`, `sw.js`,
   `scripts/validar-banco.mjs`.
-- **No se ha abierto la app en navegador** para revisar visualmente ni se ha
+- Se hizo una **prueba de humo con Chrome headless** de la portada
+  (`--dump-dom`): renderiza 195 ejercicios, el curso por defecto 1º ESO y
+  0 elementos `katex-error`. No se ha hecho revisión visual completa ni se ha
   ejecutado la auditoría `tools/audit.html`; pendiente hacerlo con
-  `npm run serve`. La validación de datos y KaTeX sí está hecha.
+  `npm run serve`.
 - No se ha hecho `git push` ni publicado en GitHub Pages.
 
 ## 8. Fuentes curriculares

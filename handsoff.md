@@ -71,8 +71,9 @@ remoto configurado en GitHub).
 
 ## Pendiente / ideas
 
-- No se ha abierto la app en un navegador para revisar visualmente los cambios
-  (solo validación de datos, KaTeX y sintaxis). Recomendable probar con
+- Se comprobó la portada con Chrome headless: muestra los 195 ejercicios, el
+  curso por defecto (1º ESO) y 0 errores de KaTeX. No se ha hecho una revisión
+  visual completa ni se ha probado `tools/audit.html`; recomendable probar con
   `npm run serve` en escritorio y móvil.
 - Ampliar el banco (por ejemplo, más ejercicios por bloque en 1º y más nivel
   «Reto» en 1º/2º) y variar la posición de la correcta al añadir.
