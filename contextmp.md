@@ -1,7 +1,7 @@
 # contextmp.md · Contexto completo de ESO Mates
 
 > Documento de traspaso para abrir un agente en este directorio
-> (`~/Desktop/PracticaMatesESO`). Lee esto antes de tocar nada.
+> (`~/Escritorio/PracticaMatesESO`). Lee esto antes de tocar nada.
 
 ## 1. Qué es este proyecto
 
@@ -18,7 +18,7 @@ pero el banco, los cursos, los formularios y la guía están adaptados a la ESO.
   <sergi.profesor@gmail.com>`.
 - **Red:** app de la red de aplicaciones de Mejora tu Docencia
   (<https://mejoratudocencia.es/aplicaciones.html>).
-- **Ubicación:** `~/Desktop/PracticaMatesESO` (repositorio git local; **sin
+- **Ubicación:** `~/Escritorio/PracticaMatesESO` (repositorio git local; **sin
   remoto en GitHub** todavía).
 - **Fecha de creación:** 22 de diciembre de 2026.
 
@@ -52,7 +52,7 @@ pero el banco, los cursos, los formularios y la guía están adaptados a la ESO.
 - **Service Worker + manifest** para PWA instalable y offline.
 
 ```bash
-cd ~/Desktop/PracticaMatesESO
+cd ~/Escritorio/PracticaMatesESO
 npm run serve                      # python -m http.server 8080
 npm run validate                   # node scripts/validar-banco.mjs
 node scripts/verificar-latex.mjs   # comprueba todas las fórmulas con KaTeX

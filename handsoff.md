@@ -9,7 +9,7 @@ Matemáticas de 1º a 4º de ESO. Es un proyecto hermano de **PAU Mates CV**
 (`sergarb1/PracticaMatesPAU`), con la misma base técnica, adaptado a los
 saberes básicos de la LOMLOE.
 
-Ubicación local: `~/Desktop/PracticaMatesESO` (repositorio git local; sin
+Ubicación local: `~/Escritorio/PracticaMatesESO` (repositorio git local; sin
 remoto configurado en GitHub).
 
 ## Estado actual

@@ -95,7 +95,7 @@ La página [`tools/audit.html`](tools/audit.html) valida el banco en el navegado
 
 ## Publicación
 
-El sitio está pensado para servirse desde una rama `main`, carpeta raíz, en GitHub Pages. El repositorio local está en `~/Desktop/PracticaMatesESO`; todavía no tiene remoto en GitHub.
+El sitio está pensado para servirse desde una rama `main`, carpeta raíz, en GitHub Pages. El repositorio local está en `~/Escritorio/PracticaMatesESO`; todavía no tiene remoto en GitHub.
 
 ## Fuentes y criterios
 
