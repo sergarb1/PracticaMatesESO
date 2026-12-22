@@ -1125,6 +1125,419 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "2e-num-13",
+    "materia": "2eso",
+    "bloque": "numeros",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Notación científica: nivel friki",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Pasa a notación científica o vuelve al número de siempre.",
+    "pista": "La mantisa va entre $1$ y $10$. Cuenta los saltos de la coma.",
+    "partes": [
+      {
+        "etiqueta": "a) $0,00045$",
+        "opciones": [
+          "$4,5\\cdot 10^{4}$",
+          "$4,5\\cdot 10^{-4}$",
+          "$45\\cdot 10^{-5}$",
+          "$4,5\\cdot 10^{-5}$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) $(2\\cdot 10^3)\\cdot(3\\cdot 10^5)$",
+        "opciones": [
+          "$6\\cdot 10^{15}$",
+          "$6\\cdot 10^{2}$",
+          "$6\\cdot 10^{8}$",
+          "$5\\cdot 10^{8}$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) $\\frac{3\\cdot 10^6}{6\\cdot 10^2}$",
+        "opciones": [
+          "$2\\cdot 10^{4}$",
+          "$5\\cdot 10^{4}$",
+          "$0,5\\cdot 10^{3}$",
+          "$5\\cdot 10^{3}$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Cuatro saltos a la derecha: $4,5\\cdot 10^{-4}$."
+      },
+      {
+        "t": "b",
+        "d": "Multiplica mantisas y suma exponentes: $6\\cdot 10^{8}$."
+      },
+      {
+        "t": "c",
+        "d": "Divide mantisas y resta exponentes: $0,5\\cdot 10^{4}=5\\cdot 10^{3}$."
+      }
+    ],
+    "truco": "Multiplicar: suma exponentes. Dividir: réstalos. Y deja la mantisa entre $1$ y $10$.",
+    "errorTipico": "Dejar la mantisa como $45\\cdot 10^{-5}$ o restar donde toca sumar."
+  },
+  {
+    "id": "2e-alg-10",
+    "materia": "2eso",
+    "bloque": "algebra",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Sistema en pareja",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Resuelve el sistema a la vieja usanza: $x+y=10$ y $x-y=4$.",
+    "pista": "Suma las dos ecuaciones: las $y$ desaparecen.",
+    "partes": [
+      {
+        "etiqueta": "a) Valor de $x$",
+        "opciones": [
+          "7",
+          "3",
+          "6",
+          "8"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Valor de $y$",
+        "opciones": [
+          "4",
+          "3",
+          "6",
+          "7"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Valor de $2x+y$",
+        "opciones": [
+          "10",
+          "14",
+          "17",
+          "20"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Suma",
+        "d": "$(x+y)+(x-y)=10+4\\Rightarrow 2x=14\\Rightarrow x=7$."
+      },
+      {
+        "t": "Sustituye",
+        "d": "$7+y=10\\Rightarrow y=3$."
+      },
+      {
+        "t": "Comprueba",
+        "d": "$2\\cdot 7+3=17$."
+      }
+    ],
+    "truco": "Si una ecuación tiene $+y$ y la otra $-y$, sumarlas es el camino corto.",
+    "errorTipico": "Restar mal los signos al sumar ecuaciones o mezclar $x$ con $y$."
+  },
+  {
+    "id": "2e-med-05",
+    "materia": "2eso",
+    "bloque": "medida",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Volumen y capacidad (la típica trampa)",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Un garrafón tiene $5$ litros de agua. Un cubo tiene $20$ cm de arista.",
+    "pista": "$1$ L $= 1$ dm$^3$ $= 1000$ cm$^3$.",
+    "partes": [
+      {
+        "etiqueta": "a) Volumen del cubo",
+        "opciones": [
+          "400 cm³",
+          "6000 cm³",
+          "8000 cm³",
+          "4000 cm³"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Capacidad del cubo en litros",
+        "opciones": [
+          "8 L",
+          "0,8 L",
+          "80 L",
+          "800 L"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) ¿Caben dos garrafones en el cubo?",
+        "opciones": [
+          "Sí, caben justos",
+          "No, faltan 2 L",
+          "Sí, y sobra 1 L",
+          "No, faltan 4 L"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Volumen",
+        "d": "$20^3=8000\\ \\text{cm}^3$."
+      },
+      {
+        "t": "Capacidad",
+        "d": "$8000:1000=8$ L."
+      },
+      {
+        "t": "Dos garrafones",
+        "d": "Necesitas $10$ L y caben $8$ L: faltan $2$ L."
+      }
+    ],
+    "truco": "De cm$^3$ a litros se divide entre $1000$; de litros a cm$^3$, se multiplica.",
+    "errorTipico": "Confundir $1$ L con $1$ cm$^3$ o multiplicar $20\\cdot 3$ en vez de $20^3$."
+  },
+  {
+    "id": "2e-geo-10",
+    "materia": "2eso",
+    "bloque": "geometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Círculos y semejanzas",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Un círculo tiene radio $5$ cm ($\\pi\\approx 3,14$). Dos triángulos semejantes tienen razón $2:3$.",
+    "pista": "Longitudes van con la razón; áreas, con la razón al cuadrado.",
+    "partes": [
+      {
+        "etiqueta": "a) Área del círculo",
+        "opciones": [
+          "$31,4\\ \\text{cm}^2$",
+          "$157\\ \\text{cm}^2$",
+          "$78,5\\ \\text{cm}^2$",
+          "$25\\ \\text{cm}^2$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Longitud de la circunferencia",
+        "opciones": [
+          "$15,7$ cm",
+          "$78,5$ cm",
+          "$62,8$ cm",
+          "$31,4$ cm"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Razón de las áreas",
+        "opciones": [
+          "$4:9$",
+          "$2:3$",
+          "$8:27$",
+          "$3:2$"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Área",
+        "d": "$\\pi r^2\\approx 3,14\\cdot 25=78,5\\ \\text{cm}^2$."
+      },
+      {
+        "t": "Longitud",
+        "d": "$2\\pi r\\approx 2\\cdot 3,14\\cdot 5=31,4$ cm."
+      },
+      {
+        "t": "Semejanza",
+        "d": "Al elevar los lados al cuadrado: $2^2:3^2=4:9$."
+      }
+    ],
+    "truco": "En semejanza, si los lados van por $k$, el área va por $k^2$ y el volumen por $k^3$.",
+    "errorTipico": "Pensar que las áreas siguen la misma razón que los lados."
+  },
+  {
+    "id": "2e-fun-06",
+    "materia": "2eso",
+    "bloque": "funciones",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "La recta más buscada",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Una recta pasa por $(1,3)$ y $(3,7)$.",
+    "pista": "Pendiente: cuánto sube la $y$ por cada paso de $x$.",
+    "partes": [
+      {
+        "etiqueta": "a) Pendiente",
+        "opciones": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Ordenada en el origen",
+        "opciones": [
+          "0",
+          "2",
+          "1",
+          "3"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Valor de $y$ en $x=5$",
+        "opciones": [
+          "9",
+          "10",
+          "13",
+          "11"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Pendiente",
+        "d": "$m=\\frac{7-3}{3-1}=\\frac{4}{2}=2$."
+      },
+      {
+        "t": "Ordenada",
+        "d": "$3=2\\cdot 1+b\\Rightarrow b=1$."
+      },
+      {
+        "t": "Valor",
+        "d": "$y=2\\cdot 5+1=11$."
+      }
+    ],
+    "truco": "Pendiente = subida entre avance. Si sale negativa, la recta baja.",
+    "errorTipico": "Invertir la fracción ($\\Delta x/\\Delta y$) u olvidar la ordenada en el origen."
+  },
+  {
+    "id": "2e-est-07",
+    "materia": "2eso",
+    "bloque": "estadistica",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Media con tabla (que no te engañen)",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Notas de un grupo: $0$ (2 alumnos), $5$ (3 alumnos), $8$ (4 alumnos) y $10$ (1 alumno).",
+    "pista": "Multiplica cada valor por su frecuencia. Para la mediana, acumula frecuencias.",
+    "partes": [
+      {
+        "etiqueta": "a) Media",
+        "opciones": [
+          "5,7",
+          "5",
+          "6",
+          "6,5"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Moda",
+        "opciones": [
+          "5",
+          "8",
+          "5,7",
+          "10"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Mediana",
+        "opciones": [
+          "5",
+          "5,5",
+          "6,5",
+          "8"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Media",
+        "d": "Total de alumnos: $10$. Suma: $0\\cdot 2+5\\cdot 3+8\\cdot 4+10\\cdot 1=57$. Media $=57:10=5,7$."
+      },
+      {
+        "t": "Moda",
+        "d": "El valor más repetido es $8$ (4 alumnos)."
+      },
+      {
+        "t": "Mediana",
+        "d": "Posiciones $5$ y $6$: una es $5$ y otra $8$. Mediana $=\\frac{5+8}{2}=6,5$."
+      }
+    ],
+    "truco": "Con tabla, cada valor pesa lo que dice su frecuencia. Nada de media simple.",
+    "errorTipico": "Hacer la media de los valores sin mirar cuántas veces se repiten."
+  },
+  {
+    "id": "2e-geo-12",
+    "materia": "2eso",
+    "bloque": "geometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Esfera: la última redonda",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Una esfera tiene radio $3$ cm. Preguntas de examen de las de siempre.",
+    "pista": "Superficie: $4\\pi r^2$. Volumen: $\\frac43\\pi r^3$.",
+    "partes": [
+      {
+        "etiqueta": "a) Superficie de la esfera",
+        "opciones": [
+          "$9\\pi\\ \\text{cm}^2$",
+          "$36\\pi\\ \\text{cm}^2$",
+          "$18\\pi\\ \\text{cm}^2$",
+          "$27\\pi\\ \\text{cm}^2$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Volumen de la esfera",
+        "opciones": [
+          "$12\\pi\\ \\text{cm}^3$",
+          "$27\\pi\\ \\text{cm}^3$",
+          "$36\\pi\\ \\text{cm}^3$",
+          "$108\\pi\\ \\text{cm}^3$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Si el radio se duplica, ¿en cuánto se multiplica el volumen?",
+        "opciones": [
+          "$\\times2$",
+          "$\\times4$",
+          "$\\times6$",
+          "$\\times8$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$4\\pi\\cdot 3^2=36\\pi\\ \\text{cm}^2$."
+      },
+      {
+        "t": "b",
+        "d": "$\\frac43\\pi\\cdot 3^3=36\\pi\\ \\text{cm}^3$."
+      },
+      {
+        "t": "c",
+        "d": "El volumen va con el cubo del radio: $2^3=8$."
+      }
+    ],
+    "truco": "Superficie con $r^2$, volumen con $r^3$. Si el radio va por $k$, el volumen va por $k^3$.",
+    "errorTipico": "Olvidar el $\\frac43$ en el volumen o pensar que duplicar el radio duplica el volumen."
   }
 ]
   );

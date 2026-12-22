@@ -452,6 +452,242 @@
     ],
     "truco": "Comprueba la diferencia o el cociente entre términos consecutivos.",
     "errorTipico": "Confundir la razón con el primer término o usar n en vez de n−1."
+  },
+  {
+    "id": "4e-num-11",
+    "materia": "4eso",
+    "bloque": "numeros",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Logaritmos e interés compuesto",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "El nivel jefe final de números. Demuestra lo que vales.",
+    "pista": "Usa $\\log(ab)=\\log a+\\log b$ y $\\log(a^n)=n\\log a$.",
+    "partes": [
+      {
+        "etiqueta": "a) $\\log 20+\\log 5$",
+        "opciones": [
+          "1",
+          "4",
+          "10",
+          "2"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) $\\log_3 81$",
+        "opciones": [
+          "4",
+          "3",
+          "9",
+          "27"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) $1000$ € al $10\\%$ anual compuesto durante $2$ años",
+        "opciones": [
+          "1100 €",
+          "1210 €",
+          "1200 €",
+          "1331 €"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\log20+\\log5=\\log100=2$."
+      },
+      {
+        "t": "b",
+        "d": "$3^4=81$, así que el logaritmo es $4$."
+      },
+      {
+        "t": "c",
+        "d": "$1000\\cdot 1,1^2=1210$ €."
+      }
+    ],
+    "truco": "Suma de logaritmos = logaritmo del producto. Te ahorra calcular números gigantes.",
+    "errorTipico": "Pensar que $\\log a+\\log b=\\log(a+b)$ o calcular interés simple en vez de compuesto."
+  },
+  {
+    "id": "4e-pro-06",
+    "materia": "4eso",
+    "bloque": "probabilidad",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Probabilidad condicionada",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "En una clase, $60\\%$ aprueba lengua, $30\\%$ aprueba mates y $20\\%$ aprueba ambas.",
+    "pista": "$P(A\\cap B)$ ya está dentro de $P(A)$: divide entre $P(A)$.",
+    "partes": [
+      {
+        "etiqueta": "a) Probabilidad de aprobar mates si ya apruebas lengua",
+        "opciones": [
+          "$20\\%$",
+          "$30\\%$",
+          "$33,3\\%$",
+          "$50\\%$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Probabilidad de aprobar lengua o mates",
+        "opciones": [
+          "0,5",
+          "0,6",
+          "0,8",
+          "0,7"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Probabilidad de suspender lengua",
+        "opciones": [
+          "0,4",
+          "0,2",
+          "0,3",
+          "0,6"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$P(\\text{mates}|\\text{lengua})=\\frac{0,2}{0,6}=\\frac13\\approx33,3\\%$."
+      },
+      {
+        "t": "b",
+        "d": "$0,6+0,3-0,2=0,7$."
+      },
+      {
+        "t": "c",
+        "d": "$1-0,6=0,4$."
+      }
+    ],
+    "truco": "Condicionada: $P(A|B)=\\frac{P(A\\cap B)}{P(B)}$. Abajo va el suceso que ya ha pasado.",
+    "errorTipico": "Intercambiar $P(A|B)$ con $P(B|A)$ o sumar la intersección dos veces."
+  },
+  {
+    "id": "4e-suc-04",
+    "materia": "4eso",
+    "bloque": "sucesiones",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Sucesiones al límite",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Series y límites sin piedad.",
+    "pista": "En una geométrica con $|r|<1$, la suma infinita es $\\frac{a_1}{1-r}$.",
+    "partes": [
+      {
+        "etiqueta": "a) Límite de $\\frac1n$ cuando $n\\to\\infty$",
+        "opciones": [
+          "1",
+          "0",
+          "$\\infty$",
+          "No existe"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Suma infinita de $1+\\frac12+\\frac14+\\dots$",
+        "opciones": [
+          "1",
+          "4",
+          "2",
+          "$\\infty$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Diferencia de $5,8,11,14,\\dots$",
+        "opciones": [
+          "2",
+          "5",
+          "14",
+          "3"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Al crecer $n$, $1/n$ se acerca a $0$."
+      },
+      {
+        "t": "b",
+        "d": "$a_1=1$, $r=\\frac12$: suma $=\\frac{1}{1-\\frac12}=2$."
+      },
+      {
+        "t": "c",
+        "d": "Cada término sube $3$: diferencia $d=3$."
+      }
+    ],
+    "truco": "Si la razón está entre $-1$ y $1$, la suma infinita converge. Si no, explota.",
+    "errorTipico": "Usar $a_1/(1+r)$ en vez de $a_1/(1-r)$ o confundir diferencia con razón."
+  },
+  {
+    "id": "4e-tri-08",
+    "materia": "4eso",
+    "bloque": "trigonometria",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Ecuación trigonométrica",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Resuelve entre $0^\\circ$ y $360^\\circ$. Hay más de una solución, no te dejes ninguna.",
+    "pista": "Dibuja la circunferencia goniométrica: el seno es la altura y el coseno el avance horizontal.",
+    "partes": [
+      {
+        "etiqueta": "a) Soluciones de $\\operatorname{sen}x=\\frac12$",
+        "opciones": [
+          "$60^\\circ$ y $120^\\circ$",
+          "$30^\\circ$ y $210^\\circ$",
+          "$30^\\circ$ y $150^\\circ$",
+          "$150^\\circ$ y $210^\\circ$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Soluciones de $\\cos x=0$",
+        "opciones": [
+          "$0^\\circ$ y $180^\\circ$",
+          "$90^\\circ$ y $180^\\circ$",
+          "$45^\\circ$ y $315^\\circ$",
+          "$90^\\circ$ y $270^\\circ$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Ángulo agudo con $\\tan x=1$",
+        "opciones": [
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Seno positivo en cuadrantes I y II: $30^\\circ$ y $180^\\circ-30^\\circ=150^\\circ$."
+      },
+      {
+        "t": "b",
+        "d": "Coseno cero en el eje Y: $90^\\circ$ y $270^\\circ$."
+      },
+      {
+        "t": "c",
+        "d": "$\\tan45^\\circ=1$."
+      }
+    ],
+    "truco": "Con la circunferencia delante, las soluciones salen solas. Y el seno tiene el mismo valor en dos cuadrantes.",
+    "errorTipico": "Quedarte solo con la solución del primer cuadrante y olvidar la del segundo."
   }
 ]
   );

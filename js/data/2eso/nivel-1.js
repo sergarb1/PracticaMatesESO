@@ -777,6 +777,124 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "2e-num-12",
+    "materia": "2eso",
+    "bloque": "numeros",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Potencias sin piedad",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Calienta motores con potencias y raíces.",
+    "pista": "Exponente negativo: dale la vuelta a la base. Potencia de potencia: multiplica exponentes.",
+    "partes": [
+      {
+        "etiqueta": "a) $2^{-3}$",
+        "opciones": [
+          "$-8$",
+          "$-6$",
+          "$\\frac{1}{8}$",
+          "$8$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) $(-3)^2$",
+        "opciones": [
+          "$-9$",
+          "$6$",
+          "$-6$",
+          "$9$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) $\\sqrt{81}+2^3$",
+        "opciones": [
+          "17",
+          "15",
+          "25",
+          "35"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$2^{-3}=\\frac{1}{2^3}=\\frac{1}{8}$."
+      },
+      {
+        "t": "b",
+        "d": "$(-3)^2=9$."
+      },
+      {
+        "t": "c",
+        "d": "$9+8=17$."
+      }
+    ],
+    "truco": "Potencia negativa no es número negativo: es «uno dividido entre».",
+    "errorTipico": "Creer que $(-3)^2=-9$ o que $2^{-3}=-8$."
+  },
+  {
+    "id": "2e-med-06",
+    "materia": "2eso",
+    "bloque": "medida",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Longitud, masa y tiempo: nivel básico",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Cambios de unidades de los que caen seguro.",
+    "pista": "De km a m se multiplica por $1000$; de g a kg se divide entre $1000$. Una hora tiene $60$ minutos.",
+    "partes": [
+      {
+        "etiqueta": "a) $1,5$ km en metros",
+        "opciones": [
+          "1500 m",
+          "150 m",
+          "15000 m",
+          "0,15 m"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) $750$ g en kilogramos",
+        "opciones": [
+          "0,075 kg",
+          "0,75 kg",
+          "7,5 kg",
+          "75 kg"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) $2$ h $30$ min en minutos",
+        "opciones": [
+          "120 min",
+          "130 min",
+          "150 min",
+          "230 min"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$1,5\\cdot 1000=1500$ m."
+      },
+      {
+        "t": "b",
+        "d": "$750:1000=0,75$ kg."
+      },
+      {
+        "t": "c",
+        "d": "$2\\cdot 60+30=150$ min."
+      }
+    ],
+    "truco": "Longitud y masa van de $1000$ en $1000$. El tiempo va de $60$ en $60$, y ahí no perdona.",
+    "errorTipico": "Mover la coma al revés o contar $100$ minutos en una hora y media."
   }
 ]
   );

@@ -311,6 +311,242 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "2e-alg-11",
+    "materia": "2eso",
+    "bloque": "algebra",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Ecuación de 2º grado y producto notable",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Aquí se caen las prisas. Respira y factoriza.",
+    "pista": "Para $x^2-5x+6=0$, busca dos números que sumen $5$ y multipliquen $6$.",
+    "partes": [
+      {
+        "etiqueta": "a) Soluciones de $x^2-5x+6=0$",
+        "opciones": [
+          "$-2$ y $-3$",
+          "1 y 6",
+          "$-1$ y 6",
+          "2 y 3"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Desarrollo de $(x+3)^2$",
+        "opciones": [
+          "$x^2+6x+9$",
+          "$x^2+9$",
+          "$x^2-6x+9$",
+          "$x^2+3x+9$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Soluciones de $x^2=16$",
+        "opciones": [
+          "Solo 4",
+          "4 y $-4$",
+          "Solo $-4$",
+          "16 y $-16$"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "(x-2)(x-3)=0\\Rightarrow x=2$ o $x=3$."
+      },
+      {
+        "t": "b",
+        "d": "$(x+3)^2=x^2+6x+9$."
+      },
+      {
+        "t": "c",
+        "d": "$x=\\pm 4$."
+      }
+    ],
+    "truco": "Producto notable: el cuadrado de una suma siempre lleva el doble del producto en medio.",
+    "errorTipico": "Pensar que $(x+3)^2=x^2+9$ o quedarte con una sola solución de $x^2=16$."
+  },
+  {
+    "id": "2e-geo-11",
+    "materia": "2eso",
+    "bloque": "geometria",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Cilindro y diagonal del ortoedro",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Un cilindro tiene radio $3$ cm y altura $10$ cm ($\\pi\\approx 3,14$). Un ortoedro mide $3$, $4$ y $12$ cm.",
+    "pista": "Volumen del cilindro: $\\pi r^2h$. Diagonal del ortoedro: Pitágoras en 3D.",
+    "partes": [
+      {
+        "etiqueta": "a) Volumen del cilindro",
+        "opciones": [
+          "$94,2\\ \\text{cm}^3$",
+          "$188,4\\ \\text{cm}^3$",
+          "$282,6\\ \\text{cm}^3$",
+          "$90\\ \\text{cm}^3$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Diagonal del ortoedro",
+        "opciones": [
+          "11 cm",
+          "15 cm",
+          "19 cm",
+          "13 cm"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Área lateral del cilindro",
+        "opciones": [
+          "$188,4\\ \\text{cm}^2$",
+          "$94,2\\ \\text{cm}^2$",
+          "$282,6\\ \\text{cm}^2$",
+          "$60\\ \\text{cm}^2$"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Volumen",
+        "d": "$\\pi\\cdot 3^2\\cdot 10\\approx 282,6\\ \\text{cm}^3$."
+      },
+      {
+        "t": "Diagonal",
+        "d": "$\\sqrt{3^2+4^2+12^2}=\\sqrt{169}=13$ cm."
+      },
+      {
+        "t": "Área lateral",
+        "d": "$2\\pi rh\\approx 2\\cdot 3,14\\cdot 3\\cdot 10=188,4\\ \\text{cm}^2$."
+      }
+    ],
+    "truco": "En 3D, la diagonal es $\\sqrt{a^2+b^2+c^2}$: Pitágoras dos veces.",
+    "errorTipico": "Usar el diámetro como radio o sumar $a+b+c$ para la diagonal."
+  },
+  {
+    "id": "2e-pro-06",
+    "materia": "2eso",
+    "bloque": "probabilidad",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Urna sin reemplazo",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Una urna tiene $4$ bolas rojas y $6$ azules. Sacas dos sin devolver la primera.",
+    "pista": "Después de la primera extracción quedan $9$ bolas, no $10$.",
+    "partes": [
+      {
+        "etiqueta": "a) Probabilidad de dos rojas",
+        "opciones": [
+          "$\\frac{1}{6}$",
+          "$\\frac{2}{15}$",
+          "$\\frac{4}{25}$",
+          "$\\frac{1}{5}$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Probabilidad de una roja y una azul (en cualquier orden)",
+        "opciones": [
+          "$\\frac{4}{15}$",
+          "$\\frac{4}{25}$",
+          "$\\frac{8}{15}$",
+          "$\\frac{2}{5}$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Probabilidad de al menos una roja",
+        "opciones": [
+          "$\\frac{1}{3}$",
+          "$\\frac{4}{15}$",
+          "$\\frac{3}{5}$",
+          "$\\frac{2}{3}$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\frac{4}{10}\\cdot\\frac{3}{9}=\\frac{12}{90}=\\frac{2}{15}$."
+      },
+      {
+        "t": "b",
+        "d": "$2\\cdot\\frac{4}{10}\\cdot\\frac{6}{9}=\\frac{48}{90}=\\frac{8}{15}$."
+      },
+      {
+        "t": "c",
+        "d": "Contrario (dos azules): $\\frac{6}{10}\\cdot\\frac{5}{9}=\\frac{1}{3}$. Entonces $1-\\frac{1}{3}=\\frac{2}{3}$."
+      }
+    ],
+    "truco": "Sin reemplazo, el denominador baja: $10$ y luego $9$. Si te olvidas, fallo seguro.",
+    "errorTipico": "Multiplicar por $4/10$ las dos veces como si devolvieras la bola."
+  },
+  {
+    "id": "2e-alg-12",
+    "materia": "2eso",
+    "bloque": "algebra",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "El examen de las compras",
+    "fuente": "LOMLOE · Matemáticas 2º ESO (adaptado)",
+    "enunciado": "Tres sándwiches y dos refrescos cuestan $11$ €. Dos sándwiches y dos refrescos cuestan $8$ €.",
+    "pista": "Resta las dos ecuaciones: los refrescos desaparecen y queda solo el precio del sándwich.",
+    "partes": [
+      {
+        "etiqueta": "a) Precio de un sándwich",
+        "opciones": [
+          "2 €",
+          "4 €",
+          "5 €",
+          "3 €"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Precio de un refresco",
+        "opciones": [
+          "1 €",
+          "1,5 €",
+          "2 €",
+          "2,5 €"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Precio de $4$ sándwiches y $3$ refrescos",
+        "opciones": [
+          "13 €",
+          "15 €",
+          "14 €",
+          "16 €"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Restando: $(3s+2r)-(2s+2r)=11-8\\Rightarrow s=3$ €."
+      },
+      {
+        "t": "b",
+        "d": "$2\\cdot3+2r=8\\Rightarrow 2r=2\\Rightarrow r=1$ €."
+      },
+      {
+        "t": "c",
+        "d": "$4\\cdot3+3\\cdot1=15$ €."
+      }
+    ],
+    "truco": "Cuando la misma incógnita aparece con el mismo coeficiente en las dos ecuaciones, réstalas y te la cargas de un golpe.",
+    "errorTipico": "Sumar las ecuaciones cuando conviene restar o no comprobar el resultado con los datos del enunciado."
   }
 ]
   );

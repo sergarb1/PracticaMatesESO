@@ -452,6 +452,124 @@
     ],
     "truco": "Ordena los datos antes de calcular mediana, moda o rango.",
     "errorTipico": "Dividir por n−1 en lugar de n o confundir frecuencia absoluta con relativa."
+  },
+  {
+    "id": "3e-num-12",
+    "materia": "3eso",
+    "bloque": "numeros",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Radicales y notación: calentamiento",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Preguntas de calentamiento antes del examen.",
+    "pista": "$\\sqrt{a\\cdot b}=\\sqrt a\\cdot\\sqrt b$. Exponente fraccionario: $a^{m/n}=\\sqrt[n]{a^m}$.",
+    "partes": [
+      {
+        "etiqueta": "a) $\\sqrt{50}$",
+        "opciones": [
+          "$5\\sqrt{2}$",
+          "$2\\sqrt{5}$",
+          "$25\\sqrt{2}$",
+          "$10\\sqrt{5}$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) $8^{2/3}$",
+        "opciones": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) $0,00032$ en notación científica",
+        "opciones": [
+          "$3,2\\cdot 10^{4}$",
+          "$32\\cdot 10^{-5}$",
+          "$3,2\\cdot 10^{-4}$",
+          "$3,2\\cdot 10^{-5}$"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\sqrt{50}=\\sqrt{25\\cdot 2}=5\\sqrt2$."
+      },
+      {
+        "t": "b",
+        "d": "$8^{2/3}=(\\sqrt[3]{8})^2=2^2=4$."
+      },
+      {
+        "t": "c",
+        "d": "$0,00032=3,2\\cdot 10^{-4}$."
+      }
+    ],
+    "truco": "Si dudas con el exponente fraccionario, piensa «raíz de abajo, potencia de arriba».",
+    "errorTipico": "Simplificar $\\sqrt{50}$ a $25\\sqrt2$ o confundir $8^{2/3}$ con $8^{3/2}$."
+  },
+  {
+    "id": "3e-pro-06",
+    "materia": "3eso",
+    "bloque": "probabilidad",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Probabilidad de andar por casa",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Una bolsa tiene $5$ caramelos de fresa y $3$ de limón.",
+    "pista": "Casos favorables entre casos posibles.",
+    "partes": [
+      {
+        "etiqueta": "a) Probabilidad de fresa",
+        "opciones": [
+          "$\\frac{3}{8}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{5}{3}$",
+          "$\\frac{5}{8}$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Probabilidad de que NO sea de fresa",
+        "opciones": [
+          "$\\frac{3}{8}$",
+          "$\\frac{5}{8}$",
+          "$\\frac{1}{8}$",
+          "$\\frac{3}{5}$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Probabilidad de fresa o limón",
+        "opciones": [
+          "0",
+          "1",
+          "$\\frac{5}{8}$",
+          "$\\frac{3}{8}$"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Favorables $5$, posibles $8$: $\\frac{5}{8}$."
+      },
+      {
+        "t": "b",
+        "d": "$1-\\frac{5}{8}=\\frac{3}{8}$, o directamente $3$ de $8$."
+      },
+      {
+        "t": "c",
+        "d": "Todos los caramelos son de uno de los dos sabores: suceso seguro, $1$."
+      }
+    ],
+    "truco": "Probabilidad y su contrario siempre suman $1$. Compruébalo y no te lías.",
+    "errorTipico": "Escribir probabilidades mayores que $1$ o intercambiar favorables y posibles."
   }
 ]
   );

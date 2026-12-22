@@ -446,6 +446,305 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "3e-num-14",
+    "materia": "3eso",
+    "bloque": "numeros",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Racionalizar y errores",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Preguntas que separan al aprobado del notable.",
+    "pista": "Para quitar una raíz del denominador, multiplica arriba y abajo por el conjugado.",
+    "partes": [
+      {
+        "etiqueta": "a) $\\frac{1}{\\sqrt5-2}$",
+        "opciones": [
+          "$\\sqrt5-2$",
+          "$\\sqrt5+2$",
+          "$\\frac{\\sqrt5+2}{9}$",
+          "$5+2$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Error absoluto al tomar $12,5$ en vez de $12,3$",
+        "opciones": [
+          "$0,02$",
+          "2",
+          "$0,2$",
+          "20"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Error relativo del apartado anterior",
+        "opciones": [
+          "$0,16\\%$",
+          "$16,3\\%$",
+          "$0,016\\%$",
+          "$1,63\\%$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Multiplica por $\\sqrt5+2$: queda $\\frac{\\sqrt5+2}{5-4}=\\sqrt5+2$."
+      },
+      {
+        "t": "b",
+        "d": "$|12,5-12,3|=0,2$."
+      },
+      {
+        "t": "c",
+        "d": "$\\frac{0,2}{12,3}\\approx 0,0163=1,63\\%$."
+      }
+    ],
+    "truco": "Error absoluto: resta en positivo. Error relativo: divide entre el valor real y pásalo a porcentaje.",
+    "errorTipico": "Dividir el error relativo entre el valor aproximado o dejarlo en decimal sin porcentaje."
+  },
+  {
+    "id": "3e-alg-12",
+    "materia": "3eso",
+    "bloque": "algebra",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Bicuadrada y sistema: modo difícil",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Modo difícil activado. Aquí se demuestra quién manda.",
+    "pista": "En la bicuadrada, haz $t=x^2$. Después deshaz el cambio y no olvides las soluciones negativas.",
+    "partes": [
+      {
+        "etiqueta": "a) Soluciones de $x^4-5x^2+4=0$",
+        "opciones": [
+          "$-1$, $1$, $-2$ y $2$",
+          "Solo 1 y 2",
+          "$-1$ y $-2$",
+          "0, 1, 2 y 4"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Soluciones del sistema $x+y=7$, $xy=12$",
+        "opciones": [
+          "2 y 5",
+          "3 y 4",
+          "1 y 12",
+          "$-3$ y $-4$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Factorización de $x^2-9$",
+        "opciones": [
+          "$(x-3)^2$",
+          "$(x+9)(x-1)$",
+          "$(x-3)(x+3)$",
+          "$x(x-9)$"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$t^2-5t+4=0\\Rightarrow t=1$ o $t=4$. Entonces $x=\\pm1$ o $x=\\pm2$."
+      },
+      {
+        "t": "b",
+        "d": "Dos números que suman $7$ y multiplican $12$: $3$ y $4$."
+      },
+      {
+        "t": "c",
+        "d": "Diferencia de cuadrados: $(x-3)(x+3)$."
+      }
+    ],
+    "truco": "Si solo hay $x^4$, $x^2$ y número, es bicuadrada: ataca con $t=x^2$.",
+    "errorTipico": "Quedarse solo con las raíces positivas de $x^2=t$ y perder las negativas."
+  },
+  {
+    "id": "3e-pro-07",
+    "materia": "3eso",
+    "bloque": "probabilidad",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Combinatoria y azar",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Cuenta bien antes de apostar. El azar no perdona las prisas.",
+    "pista": "Si el orden no importa, divide entre las permutaciones.",
+    "partes": [
+      {
+        "etiqueta": "a) Formas de elegir 2 delegados entre 6 personas",
+        "opciones": [
+          "12",
+          "30",
+          "36",
+          "15"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Probabilidad de sacar 2 cruces al lanzar 2 monedas",
+        "opciones": [
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{3}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{3}{4}$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) $P(A\\cup B)$ si $P(A)=0,4$, $P(B)=0,3$ y $P(A\\cap B)=0,1$",
+        "opciones": [
+          "0,5",
+          "0,6",
+          "0,7",
+          "0,8"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\binom{6}{2}=\\frac{6\\cdot5}{2}=15$."
+      },
+      {
+        "t": "b",
+        "d": "Casos: CC, CX, XC, XX. Solo uno tiene dos cruces: $\\frac14$."
+      },
+      {
+        "t": "c",
+        "d": "$0,4+0,3-0,1=0,6$."
+      }
+    ],
+    "truco": "Incompatibles: suma directamente. Si se solapan, resta la intersección.",
+    "errorTipico": "Sumar sin restar la intersección o contar combinaciones donde el orden no importa."
+  },
+  {
+    "id": "3e-alg-13",
+    "materia": "3eso",
+    "bloque": "algebra",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Inecuación de 2º grado",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Nivel reto. Aquí se decide quién entra al examen con nota.",
+    "pista": "Resuelve primero la ecuación (=$0$), dibuja la parábola y mira dónde queda por encima o por debajo del eje.",
+    "partes": [
+      {
+        "etiqueta": "a) Solución de $x^2-4>0$",
+        "opciones": [
+          "$-2<x<2$",
+          "$x<-2$ o $x>2$",
+          "$x>2$",
+          "$x<-2$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Solución de $x^2-4x+3\\le0$",
+        "opciones": [
+          "$x\\le1$ o $x\\ge3$",
+          "$x\\le3$",
+          "$1\\le x\\le3$",
+          "$x\\ge1$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Solución de $x^2+1>0$",
+        "opciones": [
+          "Solo $x>0$",
+          "Ningún número real",
+          "$x\\ne0$",
+          "Todos los números reales"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Raíces $x=\\pm2$. La parábola abre hacia arriba y es negativa entre ellas: $x<-2$ o $x>2$."
+      },
+      {
+        "t": "b",
+        "d": "Raíces $1$ y $3$. La parábola está por debajo del eje entre ellas: $1\\le x\\le3$."
+      },
+      {
+        "t": "c",
+        "d": "$x^2+1$ siempre es positivo: todos los reales."
+      }
+    ],
+    "truco": "Dibuja la parábola. Con la forma de U se ve al momento si la solución es «entre» o «fuera».",
+    "errorTipico": "Dar la región al revés: confundir el intervalo entre las raíces con el exterior."
+  },
+  {
+    "id": "3e-pro-08",
+    "materia": "3eso",
+    "bloque": "probabilidad",
+    "nivel": 3,
+    "tipo": "opcion",
+    "titulo": "Tabla de contingencia",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "En una escuela de música hay $50$ alumnos: $30$ tocan la guitarra. De los que tocan la guitarra, $12$ son chicas; de los que no tocan, $8$ son chicas.",
+    "pista": "Dibuja la tabla de $2\\times2$: filas guitarra sí/no, columnas chica/chico. Para la condicionada, mira solo la fila que toca.",
+    "partes": [
+      {
+        "etiqueta": "a) Probabilidad de que un alumno sea chica",
+        "opciones": [
+          "$0,4$",
+          "$0,3$",
+          "$0,5$",
+          "$0,6$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Probabilidad de que sea chica si toca la guitarra",
+        "opciones": [
+          "$0,24$",
+          "$0,4$",
+          "$0,3$",
+          "$0,6$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Probabilidad de que toque la guitarra y sea chica",
+        "opciones": [
+          "$0,4$",
+          "$0,3$",
+          "$0,24$",
+          "$0,12$"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Tabla",
+        "d": "Guitarra: $12$ chicas y $18$ chicos. No guitarra: $8$ chicas y $12$ chicos. Total de chicas: $20$."
+      },
+      {
+        "t": "a",
+        "d": "$P(\\text{chica})=\\frac{20}{50}=0,4$."
+      },
+      {
+        "t": "b",
+        "d": "$P(\\text{chica}|\\text{guitarra})=\\frac{12}{30}=0,4$."
+      },
+      {
+        "t": "c",
+        "d": "$P(\\text{guitarra}\\cap\\text{chica})=\\frac{12}{50}=0,24$."
+      }
+    ],
+    "truco": "Para la condicionada, reduce el mundo a la fila o columna del suceso que ya ha pasado.",
+    "errorTipico": "Confundir $P(A\\cap B)$ con $P(A|B)$ o leer mal la tabla."
   }
 ]
   );

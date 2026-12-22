@@ -2,7 +2,7 @@
    Precachea el shell y el banco para funcionar sin conexión.
    Los recursos ya cacheados se sirven al instante y se actualizan en segundo plano. */
 
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const CACHE = 'eso-mates-' + VERSION;
 const RUNTIME = 'eso-mates-runtime-' + VERSION;
 

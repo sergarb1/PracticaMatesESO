@@ -1495,6 +1495,419 @@
     ],
     "truco": "Comprueba la diferencia o el cociente entre términos consecutivos.",
     "errorTipico": "Confundir la razón con el primer término o usar n en vez de n−1."
+  },
+  {
+    "id": "4e-alg-10",
+    "materia": "4eso",
+    "bloque": "algebra",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Inecuación y radicales",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Cuidado con los signos y con las soluciones falsas.",
+    "pista": "Al elevar al cuadrado una ecuación con raíz, comprueba al final. Con valor absoluto, piensa en distancias.",
+    "partes": [
+      {
+        "etiqueta": "a) Solución de $\\sqrt{x+1}=3$",
+        "opciones": [
+          "8",
+          "2",
+          "9",
+          "10"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Solución de $|x-2|<4$",
+        "opciones": [
+          "$x<6$",
+          "$-2<x<6$",
+          "$2<x<6$",
+          "$-6<x<2$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Solución de $\\frac{x}{2}-1\\le 2$",
+        "opciones": [
+          "$x\\ge 6$",
+          "$x\\le 4$",
+          "$x\\le 6$",
+          "$x\\le 2$"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$x+1=9\\Rightarrow x=8$. Comprueba: $\\sqrt9=3$ ✓."
+      },
+      {
+        "t": "b",
+        "d": "Distancia a $2$ menor que $4$: $-2<x<6$."
+      },
+      {
+        "t": "c",
+        "d": "$\\frac{x}{2}\\le 3\\Rightarrow x\\le 6$."
+      }
+    ],
+    "truco": "Con $|x-a|<b$, escribe $a-b<x<a+b$. Directo y sin líos.",
+    "errorTipico": "Elevar al cuadrado sin comprobar y quedarse con raíces extrañas, u olvidar cambiar el signo."
+  },
+  {
+    "id": "4e-fun-08",
+    "materia": "4eso",
+    "bloque": "funciones",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Dominio y exponencial",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Estudio rápido de funciones. Preguntas de examen de las de regalo.",
+    "pista": "Con raíz par, lo de dentro debe ser $\\ge 0$. Con denominador, no puede ser $0$.",
+    "partes": [
+      {
+        "etiqueta": "a) Dominio de $f(x)=\\frac{1}{x-3}$",
+        "opciones": [
+          "$\\mathbb R$",
+          "$x\\ge 3$",
+          "$x\\ne 0$",
+          "$\\mathbb R\\setminus\\{3\\}$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Dominio de $f(x)=\\sqrt{x+2}$",
+        "opciones": [
+          "$x\\ge -2$",
+          "$x\\ge 2$",
+          "$x\\le -2$",
+          "$x>-2$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Valores de $2^x$ para $x=0$ y $x=3$",
+        "opciones": [
+          "0 y 6",
+          "1 y 8",
+          "1 y 6",
+          "2 y 8"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "El denominador se anula en $x=3$: fuera ese valor."
+      },
+      {
+        "t": "b",
+        "d": "$x+2\\ge0\\Rightarrow x\\ge-2$."
+      },
+      {
+        "t": "c",
+        "d": "$2^0=1$ y $2^3=8$."
+      }
+    ],
+    "truco": "Dominio: busca qué número rompe la función. Lo que rompe, fuera.",
+    "errorTipico": "Poner $x>3$ en vez de $x\\ne3$ o calcular $2^3=6$."
+  },
+  {
+    "id": "4e-tri-07",
+    "materia": "4eso",
+    "bloque": "trigonometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Sombras y alturas",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Desde un punto del suelo, a $20$ m de la base de una torre, se ve la parte alta con un ángulo de elevación de $45^\\circ$.",
+    "pista": "$\\tan(\\text{ángulo})=\\frac{\\text{opuesto}}{\\text{contiguo}}$.",
+    "partes": [
+      {
+        "etiqueta": "a) Altura de la torre",
+        "opciones": [
+          "10 m",
+          "$20\\sqrt3$ m",
+          "20 m",
+          "40 m"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Altura si el ángulo fuera $60^\\circ$",
+        "opciones": [
+          "20 m",
+          "$\\frac{20}{\\sqrt3}$ m",
+          "40 m",
+          "$20\\sqrt3$ m"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Razón trigonométrica usada",
+        "opciones": [
+          "Tangente",
+          "Seno",
+          "Coseno",
+          "Ninguna"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$h=20\\cdot\\tan45^\\circ=20\\cdot 1=20$ m."
+      },
+      {
+        "t": "b",
+        "d": "$h=20\\cdot\\tan60^\\circ=20\\sqrt3$ m."
+      },
+      {
+        "t": "c",
+        "d": "Relacionas los dos catetos: tangente."
+      }
+    ],
+    "truco": "Dibuja el triángulo y decide qué lados conoces. Si son los dos catetos, toca tangente.",
+    "errorTipico": "Usar seno o coseno cuando solo relacionas los dos catetos."
+  },
+  {
+    "id": "4e-geo-09",
+    "materia": "4eso",
+    "bloque": "geometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Vectores y rectas",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Trabaja con los puntos $A(1,2)$ y $B(4,6)$.",
+    "pista": "Vector $AB=B-A$. Distancia = módulo del vector. Punto medio = media de coordenadas.",
+    "partes": [
+      {
+        "etiqueta": "a) Vector $\\overrightarrow{AB}$",
+        "opciones": [
+          "$(5,8)$",
+          "$(3,4)$",
+          "$(3,8)$",
+          "$(-3,-4)$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Distancia entre $A$ y $B$",
+        "opciones": [
+          "7",
+          "12",
+          "5",
+          "25"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Punto medio de $AB$",
+        "opciones": [
+          "$(2,4)$",
+          "$(5,8)$",
+          "$(3,3)$",
+          "$\\left(\\frac52,4\\right)$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$(4-1,6-2)=(3,4)$."
+      },
+      {
+        "t": "b",
+        "d": "$\\sqrt{3^2+4^2}=5$."
+      },
+      {
+        "t": "c",
+        "d": "$\\left(\\frac{1+4}{2},\\frac{2+6}{2}\\right)=\\left(\\frac52,4\\right)$."
+      }
+    ],
+    "truco": "Distancia entre dos puntos: Pitágoras disfrazado de coordenadas.",
+    "errorTipico": "Restar $A-B$ en vez de $B-A$ o dividir mal el punto medio."
+  },
+  {
+    "id": "4e-est-07",
+    "materia": "4eso",
+    "bloque": "estadistica",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Datos con mala leche",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Media de $x$ $=5$, media de $y$ $=8$, covarianza $=6$ y varianza de $x$ $=4$.",
+    "pista": "Pendiente de regresión $m=\\frac{\\text{covarianza}}{\\text{varianza de }x}$. La recta pasa por $(\\bar x,\\bar y)$.",
+    "partes": [
+      {
+        "etiqueta": "a) Pendiente de la recta de regresión",
+        "opciones": [
+          "$1,5$",
+          "$0,67$",
+          "2",
+          "6"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Término independiente",
+        "opciones": [
+          "$-0,5$",
+          "$0,5$",
+          "8",
+          "5"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Valor estimado de $y$ si $x=7$",
+        "opciones": [
+          "$9,5$",
+          "$10,5$",
+          "11",
+          "12"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$m=\\frac64=1,5$."
+      },
+      {
+        "t": "b",
+        "d": "$8=1,5\\cdot 5+n\\Rightarrow n=0,5$."
+      },
+      {
+        "t": "c",
+        "d": "$y=0,5+1,5\\cdot 7=11$."
+      }
+    ],
+    "truco": "La recta de regresión siempre pasa por el punto de las medias $(\\bar x,\\bar y)$. Úsalo para comprobar.",
+    "errorTipico": "Dividir la varianza entre la covarianza u olvidar pasar por las medias."
+  },
+  {
+    "id": "4e-fun-09",
+    "materia": "4eso",
+    "bloque": "funciones",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Función logarítmica",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "La función $f(x)=\\log(x-1)$ pide permiso. ¿Cuándo existe?",
+    "pista": "El logaritmo solo admite números positivos: lo de dentro debe ser mayor que $0$.",
+    "partes": [
+      {
+        "etiqueta": "a) Dominio de $f(x)=\\log(x-1)$",
+        "opciones": [
+          "$x\\ge1$",
+          "$x<1$",
+          "$x\\ne1$",
+          "$x>1$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) $\\log_2 16$",
+        "opciones": [
+          "4",
+          "2",
+          "8",
+          "16"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Valor de $\\log 1000$",
+        "opciones": [
+          "2",
+          "3",
+          "4",
+          "100"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$x-1>0\\Rightarrow x>1$."
+      },
+      {
+        "t": "b",
+        "d": "$2^4=16$, así que $\\log_2 16=4$."
+      },
+      {
+        "t": "c",
+        "d": "$10^3=1000$, así que $\\log 1000=3$."
+      }
+    ],
+    "truco": "Logaritmo: lo de dentro tiene que ser $>0$. Ni cero ni negativo.",
+    "errorTipico": "Aceptar $x=1$ en $\\log(x-1)$ o confundir logaritmo con elevar al cuadrado."
+  },
+  {
+    "id": "4e-geo-10",
+    "materia": "4eso",
+    "bloque": "geometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Ecuación de la circunferencia",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "La circunferencia también se escribe con ecuación. Pregunta de examen clásica.",
+    "pista": "Circunferencia: $(x-a)^2+(y-b)^2=r^2$.",
+    "partes": [
+      {
+        "etiqueta": "a) Ecuación de centro $(2,-1)$ y radio $3$",
+        "opciones": [
+          "$(x+2)^2+(y-1)^2=9$",
+          "$(x-2)^2+(y+1)^2=9$",
+          "$(x-2)^2+(y-1)^2=3$",
+          "$(x-2)^2+(y+1)^2=3$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Radio de $x^2+y^2=25$",
+        "opciones": [
+          "25",
+          "12,5",
+          "5",
+          "$\\sqrt5$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) ¿Pertenece $(2,1)$ a $x^2+y^2=5$?",
+        "opciones": [
+          "No",
+          "Solo si $x=0$",
+          "Falta información",
+          "Sí"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Centro $(2,-1)$: $(x-2)^2+(y+1)^2=r^2=3^2=9$."
+      },
+      {
+        "t": "b",
+        "d": "$r^2=25\\Rightarrow r=5$."
+      },
+      {
+        "t": "c",
+        "d": "$2^2+1^2=5$: sí, está en la circunferencia."
+      }
+    ],
+    "truco": "Si ves el centro, cambia el signo dentro del paréntesis. Si ves $r^2$, saca la raíz.",
+    "errorTipico": "Confundir $r^2$ con $r$ o equivocar el signo del centro al escribir la ecuación."
   }
 ]
   );

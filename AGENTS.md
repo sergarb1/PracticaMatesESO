@@ -45,8 +45,8 @@ handsoff.md                   traspaso técnico y estado del proyecto
 
 ## Estado de la app
 
-- Banco actual: **195 ejercicios** y **388 apartados** en 12 archivos (3 niveles
-  por curso): 44 de 1º ESO, 49 de 2º ESO, 50 de 3º ESO y 52 de 4º ESO.
+- Banco actual: **247 ejercicios** y **544 apartados** en 12 archivos (3 niveles
+  por curso): 57 de 1º ESO, 62 de 2º ESO, 63 de 3º ESO y 65 de 4º ESO.
 - **4 cursos**: `1eso`, `2eso`, `3eso`, `4eso`. Cada uno declara sus bloques en
   `MATERIAS` de `js/app.js`. **9 bloques temáticos**: `numeros`, `algebra`,
   `medida`, `geometria`, `funciones`, `estadistica`, `probabilidad`,
@@ -60,7 +60,7 @@ handsoff.md                   traspaso técnico y estado del proyecto
 - Todas las preguntas son de **opción múltiple**; cada apartado tiene 4 opciones
   con distractores verosímiles y la solución se responde tocando. El banco usa
   siempre `partes`.
-- La respuesta correcta está repartida entre los cuatro índices (≈99/97/96/96).
+- La respuesta correcta está repartida entre los cuatro índices (138/136/135/135).
 - Vistas por hash: `#/entrenar`, `#/pasos`, `#/simulacro`, `#/formulario`,
   `#/guia`, `#/progreso`.
 - `js/app.js` define `MATERIAS`, `BLOQUES` y el `Store`. El banco se carga antes

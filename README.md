@@ -7,7 +7,7 @@ Proyecto de [El Círculo de las Mates](https://sergarb1.github.io/elcirculodelas
 ## Qué incluye
 
 - **4 cursos seleccionables:** 1º, 2º, 3º y 4º de ESO. Cada curso muestra solo los bloques que le corresponden.
-- **195 ejercicios** repartidos en 9 bloques temáticos y tres niveles (básico, medio y reto), todos de opción múltiple y pensados para responder tocando en el móvil:
+- **247 ejercicios** repartidos en 9 bloques temáticos y tres niveles (básico, medio y reto), todos de opción múltiple y pensados para responder tocando en el móvil. Hay ejercicios tipo prueba y con tono desenfadado, cada uno con su pista, truco y error típico:
   - corrección automática de opción múltiple, sin escribir resultados,
   - **pista** antes de la solución,
   - **solución paso a paso**,
@@ -24,10 +24,10 @@ Proyecto de [El Círculo de las Mates](https://sergarb1.github.io/elcirculodelas
 
 | Curso | Ejercicios | Apartados | Bloques |
 |---|---:|---:|---|
-| 1º ESO | 44 | 82 | Números, Álgebra, Medida, Geometría, Estadística, Probabilidad |
-| 2º ESO | 49 | 98 | Números, Álgebra, Medida, Geometría, Funciones, Estadística, Probabilidad |
-| 3º ESO | 50 | 106 | Números, Sucesiones, Álgebra, Geometría, Funciones, Estadística, Probabilidad |
-| 4º ESO | 52 | 102 | Números, Álgebra, Sucesiones, Funciones, Trigonometría, Geometría, Estadística, Probabilidad |
+| 1º ESO | 57 | 125 | Números, Álgebra, Medida, Geometría, Estadística, Probabilidad |
+| 2º ESO | 62 | 136 | Números, Álgebra, Medida, Geometría, Funciones, Estadística, Probabilidad |
+| 3º ESO | 63 | 140 | Números, Sucesiones, Álgebra, Geometría, Funciones, Estadística, Probabilidad |
+| 4º ESO | 65 | 143 | Números, Álgebra, Sucesiones, Funciones, Trigonometría, Geometría, Estadística, Probabilidad |
 
 Los datos están separados por curso y nivel: `js/data/<curso>/nivel-1.js`, `nivel-2.js` y `nivel-3.js`. El esquema completo está en [`js/data/README.md`](js/data/README.md).
 

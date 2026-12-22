@@ -1380,6 +1380,360 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "3e-num-13",
+    "materia": "3eso",
+    "bloque": "numeros",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Radicales y fracciones",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Operaciones de nivel medio. Sin miedo.",
+    "pista": "Para sumar radicales tienen que ser semejantes: mismo índice y mismo radicando.",
+    "partes": [
+      {
+        "etiqueta": "a) $\\sqrt{8}+\\sqrt{18}$",
+        "opciones": [
+          "$\\sqrt{26}$",
+          "$6\\sqrt{2}$",
+          "$5\\sqrt{2}$",
+          "$2\\sqrt{5}$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) $\\frac{2}{\\sqrt{3}}$ racionalizado",
+        "opciones": [
+          "$2\\sqrt{3}$",
+          "$\\frac{\\sqrt{3}}{3}$",
+          "$\\frac{3}{2\\sqrt{3}}$",
+          "$\\frac{2\\sqrt{3}}{3}$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) $(\\sqrt{5})^2+(\\sqrt{3})^2$",
+        "opciones": [
+          "8",
+          "2",
+          "15",
+          "16"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\sqrt8=2\\sqrt2$ y $\\sqrt{18}=3\\sqrt2$; suma: $5\\sqrt2$."
+      },
+      {
+        "t": "b",
+        "d": "Multiplica arriba y abajo por $\\sqrt3$: $\\frac{2\\sqrt3}{3}$."
+      },
+      {
+        "t": "c",
+        "d": "$5+3=8$."
+      }
+    ],
+    "truco": "Antes de sumar radicales, saca factores fuera de la raíz. Y para quitar una raíz de abajo, multiplica arriba y abajo.",
+    "errorTipico": "Sumar radicandos ($\\sqrt8+\\sqrt{18}=\\sqrt{26}$) o no multiplicar arriba y abajo al racionalizar."
+  },
+  {
+    "id": "3e-alg-11",
+    "materia": "3eso",
+    "bloque": "algebra",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Ecuación de 2º grado e inecuación",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Resuelve sin que se te escape ninguna solución.",
+    "pista": "Si no hay dos números que sumen y multipliquen, usa la fórmula de la ecuación de 2º grado.",
+    "partes": [
+      {
+        "etiqueta": "a) Soluciones de $x^2-7x+10=0$",
+        "opciones": [
+          "$-2$ y $-5$",
+          "2 y 5",
+          "1 y 10",
+          "$-1$ y $-10$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Soluciones de $x^2-4x=0$",
+        "opciones": [
+          "Solo 4",
+          "Solo 0",
+          "0 y 4",
+          "0 y $-4$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Solución de $2x-6>0$",
+        "opciones": [
+          "$x<3$",
+          "$x>-3$",
+          "$x>6$",
+          "$x>3$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$(x-2)(x-5)=0\\Rightarrow x=2$ o $x=5$."
+      },
+      {
+        "t": "b",
+        "d": "Saca factor común: $x(x-4)=0\\Rightarrow x=0$ o $x=4$."
+      },
+      {
+        "t": "c",
+        "d": "$2x>6\\Rightarrow x>3$."
+      }
+    ],
+    "truco": "En inecuaciones, si divides o multiplicas por un negativo, cambia el signo de la desigualdad.",
+    "errorTipico": "Perder la solución $x=0$ al dividir por $x$ sin pensarlo."
+  },
+  {
+    "id": "3e-geo-09",
+    "materia": "3eso",
+    "bloque": "geometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Semejanza y esfera",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Dos triángulos semejantes y una esfera de radio $3$ cm.",
+    "pista": "Escala de longitud $k$, de área $k^2$, de volumen $k^3$.",
+    "partes": [
+      {
+        "etiqueta": "a) En un triángulo de lados $3,4,5$, el homólogo del lado $3$ mide $9$ en el otro. ¿Cuánto mide el homólogo de $4$?",
+        "opciones": [
+          "12 cm",
+          "8 cm",
+          "10 cm",
+          "15 cm"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) Razón de áreas si la de longitud es $k=3$",
+        "opciones": [
+          "3",
+          "9",
+          "6",
+          "27"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Volumen de la esfera de radio $3$ cm",
+        "opciones": [
+          "$12\\pi\\ \\text{cm}^3$",
+          "$27\\pi\\ \\text{cm}^3$",
+          "$36\\pi\\ \\text{cm}^3$",
+          "$108\\pi\\ \\text{cm}^3$"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "La razón es $9:3=3$; el homólogo de $4$ mide $4\\cdot 3=12$ cm."
+      },
+      {
+        "t": "b",
+        "d": "Área: $k^2=3^2=9$."
+      },
+      {
+        "t": "c",
+        "d": "$V=\\frac{4}{3}\\pi\\cdot 3^3=36\\pi\\ \\text{cm}^3$."
+      }
+    ],
+    "truco": "Antes de tocar el volumen, pregunta: ¿longitud, área o volumen? Cada uno va con su potencia de $k$.",
+    "errorTipico": "Multiplicar el área por $k$ en vez de por $k^2$ u olvidar el $\\frac{4}{3}$ en la esfera."
+  },
+  {
+    "id": "3e-suc-05",
+    "materia": "3eso",
+    "bloque": "sucesiones",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Sucesiones en racha",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Observa los patrones y no pierdas la cuenta.",
+    "pista": "En una aritmética se suma siempre lo mismo; en una geométrica se multiplica.",
+    "partes": [
+      {
+        "etiqueta": "a) Término $20$ de $4,7,10,13,\\dots$",
+        "opciones": [
+          "58",
+          "60",
+          "64",
+          "61"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Término general de $3,6,12,24,\\dots$",
+        "opciones": [
+          "$3\\cdot 2^{n-1}$",
+          "$3\\cdot 2^{n}$",
+          "$2\\cdot 3^{n-1}$",
+          "$3^n$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Suma de los $10$ primeros de $2,4,6,8,\\dots$",
+        "opciones": [
+          "100",
+          "110",
+          "120",
+          "90"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "Diferencia $3$: $a_{20}=4+19\\cdot 3=61$."
+      },
+      {
+        "t": "b",
+        "d": "Primero $3$ y razón $2$: $a_n=3\\cdot 2^{n-1}$."
+      },
+      {
+        "t": "c",
+        "d": "$2+4+\\dots+20=2(1+2+\\dots+10)=2\\cdot 55=110$."
+      }
+    ],
+    "truco": "En aritmética: $a_n=a_1+(n-1)d$. El término $n$ cuenta desde $1$, no desde $0$.",
+    "errorTipico": "Usar $n$ en vez de $n-1$ o sumar sin fijarte en cuántos términos hay."
+  },
+  {
+    "id": "3e-fun-07",
+    "materia": "3eso",
+    "bloque": "funciones",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Parábola en su punto",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Estudia la parábola $y=x^2-4x+3$.",
+    "pista": "El vértice está en $x=-\\frac{b}{2a}$.",
+    "partes": [
+      {
+        "etiqueta": "a) Coordenada $x$ del vértice",
+        "opciones": [
+          "$-2$",
+          "1",
+          "2",
+          "4"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Coordenada $y$ del vértice",
+        "opciones": [
+          "0",
+          "1",
+          "3",
+          "$-1$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Cortes con el eje $x$",
+        "opciones": [
+          "$x=1$ y $x=3$",
+          "$x=-1$ y $x=-3$",
+          "$x=0$ y $x=4$",
+          "$x=2$ y $x=3$"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Vértice en x",
+        "d": "$x=\\frac{4}{2}=2$."
+      },
+      {
+        "t": "Vértice en y",
+        "d": "$y=2^2-4\\cdot 2+3=-1$."
+      },
+      {
+        "t": "Cortes",
+        "d": "$x^2-4x+3=0\\Rightarrow(x-1)(x-3)=0\\Rightarrow x=1,3$."
+      }
+    ],
+    "truco": "El eje de simetría parte las raíces justo por la mitad: la media de las raíces te da el vértice.",
+    "errorTipico": "Olvidar el signo menos en $-\\frac{b}{2a}$ o confundir la $y$ del vértice."
+  },
+  {
+    "id": "3e-geo-10",
+    "materia": "3eso",
+    "bloque": "geometria",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Prismas y pirámides",
+    "fuente": "LOMLOE · Matemáticas 3º ESO (adaptado)",
+    "enunciado": "Un prisma y una pirámide tienen base de $12\\ \\text{cm}^2$ y altura $5$ cm.",
+    "pista": "Volumen del prisma: área de la base por altura. Pirámide: un tercio de eso.",
+    "partes": [
+      {
+        "etiqueta": "a) Volumen del prisma",
+        "opciones": [
+          "$30\\ \\text{cm}^3$",
+          "$120\\ \\text{cm}^3$",
+          "$60\\ \\text{cm}^3$",
+          "$15\\ \\text{cm}^3$"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Volumen de la pirámide",
+        "opciones": [
+          "$30\\ \\text{cm}^3$",
+          "$60\\ \\text{cm}^3$",
+          "$15\\ \\text{cm}^3$",
+          "$20\\ \\text{cm}^3$"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Superficie total de un cubo de arista $4$ cm",
+        "opciones": [
+          "$96\\ \\text{cm}^2$",
+          "$16\\ \\text{cm}^2$",
+          "$48\\ \\text{cm}^2$",
+          "$64\\ \\text{cm}^2$"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$V=12\\cdot5=60\\ \\text{cm}^3$."
+      },
+      {
+        "t": "b",
+        "d": "$V=\\frac{12\\cdot5}{3}=20\\ \\text{cm}^3$."
+      },
+      {
+        "t": "c",
+        "d": "Seis caras de $4^2=16$: $6\\cdot16=96\\ \\text{cm}^2$."
+      }
+    ],
+    "truco": "Prisma: base por altura. Pirámide: un tercio. Si dudas, la pirámide siempre pierde un tercio.",
+    "errorTipico": "Usar la fórmula del prisma para la pirámide u olvidar las seis caras en la superficie del cubo."
   }
 ]
   );

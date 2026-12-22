@@ -477,7 +477,7 @@
         <div class="hero-texto">
           <p class="eyebrow"><span class="punto"></span> ESO · Matemáticas · 1º a 4º</p>
           <h1>Matemáticas, <span class="degradado">paso a paso</span>.</h1>
-          <p class="hero-desc">Elige tu curso, resuelve tests interactivos y aprende con pistas, trucos y explicaciones. Sin prisa: primero se entiende, después se aprueba.</p>
+          <p class="hero-desc">Elige tu curso, resuelve tests interactivos y aprende con pistas, trucos y explicaciones. Sin dramas: primero se entiende y después se aprueba.</p>
           <div class="hero-stats">
             <div class="hero-stat"><strong>${DATA.length}</strong><span>ejercicios</span></div>
             <div class="hero-stat"><strong>4</strong><span>cursos</span></div>
@@ -1460,7 +1460,7 @@
         <div class="guia-titulo"><span>03</span><h2>Cómo usar esta app</h2></div>
         <div class="guia-pasos">
           <div><span>1</span><h3>Elige tu curso</h3><p>1º y 2º forman el primer ciclo; 3º y 4º, el segundo. Cada curso muestra solo los bloques que le corresponden.</p></div>
-          <div><span>2</span><h3>Entrena por bloques</h3><p>Filtra por bloque y nivel, usa la pista antes que la solución y lee el error típico aunque aciertes.</p></div>
+          <div><span>2</span><h3>Entrena por bloques</h3><p>Filtra por bloque y nivel, tira de la pista antes de rendirte y lee el error típico aunque aciertes. Los cracks aprenden hasta cuando aciertan.</p></div>
           <div><span>3</span><h3>Ordena pasos</h3><p>El modo Pasos entrena el orden del razonamiento. Saber explicar el proceso vale tanto como acertar.</p></div>
           <div><span>4</span><h3>Haz simulacros</h3><p>60 minutos, sin pistas. Al entregar verás la corrección y podrás leer todas las soluciones.</p></div>
         </div>
@@ -1472,7 +1472,7 @@
           <div class="guia-card"><h3>Antes de calcular</h3><p>Escribe qué te piden y qué datos tienes. Un esquema, una tabla o una ecuación bien planteada ahorran la mitad del trabajo.</p></div>
           <div class="guia-card"><h3>Después de calcular</h3><p>Comprueba la respuesta en el enunciado: ¿tiene sentido? ¿Las unidades son correctas? ¿El resultado está en el rango esperado?</p></div>
         </div>
-        <div class="aviso"><strong>El error enseña:</strong> si fallas un ejercicio, lee la pista y el error típico antes de abrir la solución. Vuelve a intentarlo al día siguiente: así se consolida.</div>
+        <div class="aviso"><strong>El error enseña:</strong> si la lías en un ejercicio, no pasa nada. Lee la pista y el error típico antes de abrir la solución y vuelve a intentarlo al día siguiente. Así se consolida de verdad.</div>
       </section>
 
       <section class="guia-bloque">

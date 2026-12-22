@@ -722,6 +722,301 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "1e-num-14",
+    "materia": "1eso",
+    "bloque": "numeros",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Rebajas gamberras",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "Unas zapatillas de $80$ € con un $25\\%$ de descuento. Una sudadera de $50$ € que sube un $20\\%$.",
+    "pista": "Calcula primero el porcentaje y luego súmalo o réstalo al precio inicial.",
+    "partes": [
+      {
+        "etiqueta": "a) Precio rebajado de las zapatillas",
+        "opciones": [
+          "55 €",
+          "65 €",
+          "60 €",
+          "75 €"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) Precio final de la sudadera",
+        "opciones": [
+          "55 €",
+          "58 €",
+          "70 €",
+          "60 €"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) Descuento total si sobre las zapatillas rebajadas aplican otro $10\\%$",
+        "opciones": [
+          "$32,5\\%$",
+          "$30\\%$",
+          "$35\\%$",
+          "$40\\%$"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Zapatillas",
+        "d": "$80\\cdot 0,75=60$ €."
+      },
+      {
+        "t": "Sudadera",
+        "d": "$50\\cdot 1,20=60$ €."
+      },
+      {
+        "t": "Doble descuento",
+        "d": "Sobre $60$ €, el $10\\%$ deja $54$ €. Respecto a $80$ €, el descuento es $\\frac{26}{80}=0,325=32,5\\%$."
+      }
+    ],
+    "truco": "Subir o bajar un porcentaje es multiplicar por $1\\pm$ el porcentaje en decimal. Directo y sin dramas.",
+    "errorTipico": "Sumar porcentajes sin mirar la base: $25\\%+10\\%$ no es $35\\%$."
+  },
+  {
+    "id": "1e-alg-10",
+    "materia": "1eso",
+    "bloque": "algebra",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Ecuaciones en modo examen",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "Despeja con calma. Los signos son traicioneros.",
+    "pista": "Lo que pasa al otro lado cambia de operación. Y no olvides multiplicar todo el paréntesis.",
+    "partes": [
+      {
+        "etiqueta": "a) $2x+7=19$",
+        "opciones": [
+          "5",
+          "6",
+          "12",
+          "13"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) $3(x-2)=18$",
+        "opciones": [
+          "4",
+          "5",
+          "8",
+          "6"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) $\\frac{x}{3}+2=5$",
+        "opciones": [
+          "3",
+          "21",
+          "7",
+          "9"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Primera",
+        "d": "$2x=12\\Rightarrow x=6$."
+      },
+      {
+        "t": "Segunda",
+        "d": "Reparte: $3x-6=18\\Rightarrow 3x=24\\Rightarrow x=8$."
+      },
+      {
+        "t": "Tercera",
+        "d": "$\\frac{x}{3}=3\\Rightarrow x=9$."
+      }
+    ],
+    "truco": "Sustituye la solución en la ecuación. Si cuadra a la primera, no te rayes más.",
+    "errorTipico": "Pasar un término sin cambiar el signo o multiplicar solo parte del paréntesis."
+  },
+  {
+    "id": "1e-med-05",
+    "materia": "1eso",
+    "bloque": "medida",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Cambio de unidades: que no te timen",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "En el mercado y en la pista de atletismo pasan cosas así.",
+    "pista": "Longitud y masa van de $1000$ en $1000$. La superficie, de $100$ en $100$.",
+    "partes": [
+      {
+        "etiqueta": "a) $2,5$ km en metros",
+        "opciones": [
+          "2500 m",
+          "250 m",
+          "25000 m",
+          "250000 m"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) $3,2$ kg en gramos",
+        "opciones": [
+          "32 g",
+          "3200 g",
+          "320 g",
+          "32000 g"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) $4500\\ \\text{cm}^2$ en metros cuadrados",
+        "opciones": [
+          "$0,045\\ \\text{m}^2$",
+          "$4,5\\ \\text{m}^2$",
+          "$0,45\\ \\text{m}^2$",
+          "$45\\ \\text{m}^2$"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Longitud",
+        "d": "$2,5\\cdot 1000=2500$ m."
+      },
+      {
+        "t": "Masa",
+        "d": "$3,2\\cdot 1000=3200$ g."
+      },
+      {
+        "t": "Superficie",
+        "d": "$1\\ \\text{m}^2=10000\\ \\text{cm}^2$, así que $4500:10000=0,45\\ \\text{m}^2$."
+      }
+    ],
+    "truco": "Dibuja la escalera de unidades. En superficie cada escalón se recorre dos veces.",
+    "errorTipico": "Mover la coma tres posiciones en superficie: son dos, porque $1\\ \\text{m}^2=100\\ \\text{dm}^2$."
+  },
+  {
+    "id": "1e-est-07",
+    "materia": "1eso",
+    "bloque": "estadistica",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Las notas del trimestre",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "Cinco colegas sacan estas notas: $3, 5, 6, 6, 10$.",
+    "pista": "Para la media, suma y divide. Para la mediana, ordena primero.",
+    "partes": [
+      {
+        "etiqueta": "a) Media",
+        "opciones": [
+          "5",
+          "5,5",
+          "6,5",
+          "6"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Mediana",
+        "opciones": [
+          "6",
+          "5",
+          "7",
+          "10"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Rango",
+        "opciones": [
+          "4",
+          "7",
+          "6",
+          "10"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Media",
+        "d": "$(3+5+6+6+10):5=30:5=6$."
+      },
+      {
+        "t": "Mediana",
+        "d": "Ordenadas: $3,5,6,6,10$; el valor central es $6$."
+      },
+      {
+        "t": "Rango",
+        "d": "$10-3=7$."
+      }
+    ],
+    "truco": "Media: reparto. Mediana: el del medio. Moda: el que más sale. No los mezcles.",
+    "errorTipico": "Calcular la mediana sin ordenar los datos o confundir media con mediana."
+  },
+  {
+    "id": "1e-num-16",
+    "materia": "1eso",
+    "bloque": "numeros",
+    "nivel": 2,
+    "tipo": "opcion",
+    "titulo": "Fracciones: multiplicar y dividir",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "Operaciones con fracciones de las que caen en el examen. Sin piedad con los que multiplican en cruz al dividir.",
+    "pista": "Multiplicar: numerador por numerador y denominador por denominador. Dividir: dale la vuelta a la segunda fracción.",
+    "partes": [
+      {
+        "etiqueta": "a) $\\frac{2}{3}\\cdot\\frac{3}{4}$",
+        "opciones": [
+          "$\\frac{1}{2}$",
+          "$\\frac{5}{7}$",
+          "$\\frac{6}{7}$",
+          "$\\frac{2}{3}$"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) $\\frac{4}{5}:\\frac{2}{3}$",
+        "opciones": [
+          "$\\frac{8}{15}$",
+          "$\\frac{6}{5}$",
+          "$\\frac{5}{6}$",
+          "$\\frac{2}{5}$"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) $\\frac{3}{4}$ de $20$",
+        "opciones": [
+          "12",
+          "16",
+          "15",
+          "18"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\frac{2\\cdot 3}{3\\cdot 4}=\\frac{6}{12}=\\frac{1}{2}$."
+      },
+      {
+        "t": "b",
+        "d": "$\\frac{4}{5}\\cdot\\frac{3}{2}=\\frac{12}{10}=\\frac{6}{5}$."
+      },
+      {
+        "t": "c",
+        "d": "$20:4\\cdot 3=15$."
+      }
+    ],
+    "truco": "Antes de multiplicar, simplifica: si un número de arriba y otro de abajo comparten factor, táchalos y respira.",
+    "errorTipico": "Multiplicar en cruz cuando toca dividir o dividir el numerador y dejar el denominador igual."
   }
 ]
   );

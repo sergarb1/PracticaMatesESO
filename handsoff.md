@@ -15,17 +15,17 @@ Rama `main`, carpeta raíz, en GitHub Pages.
 
 ## Estado actual
 
-- **195 ejercicios · 388 apartados · 12 archivos de datos**:
-  - 1º ESO: 44 ejercicios · 82 apartados · 6 bloques
-  - 2º ESO: 49 ejercicios · 98 apartados · 7 bloques
-  - 3º ESO: 50 ejercicios · 106 apartados · 7 bloques
-  - 4º ESO: 52 ejercicios · 102 apartados · 8 bloques
+- **247 ejercicios · 544 apartados · 12 archivos de datos**:
+  - 1º ESO: 57 ejercicios · 125 apartados · 6 bloques
+  - 2º ESO: 62 ejercicios · 136 apartados · 7 bloques
+  - 3º ESO: 63 ejercicios · 140 apartados · 7 bloques
+  - 4º ESO: 65 ejercicios · 143 apartados · 8 bloques
 - Niveles de dificultad internos: 1 Básico, 2 Medio, 3 Reto.
-- Posición de la correcta equilibrada: 99/97/96/96.
+- Posición de la correcta equilibrada: 138/136/135/135.
 - Vistas: Entrenar, Pasos, Simulacro (60 min), Formulario, Guía, Progreso.
-- PWA offline con KaTeX local (`VERSION = 'v1.0.0'` en `sw.js`).
+- PWA offline con KaTeX local (`VERSION = 'v1.1.0'` en `sw.js`).
 - `npm run validate` → **Todo correcto.**
-- `node scripts/verificar-latex.mjs` → **2071 fórmulas · 0 errores.**
+- `node scripts/verificar-latex.mjs` → **2983 fórmulas · 0 errores.**
 - `node --check` correcto en `js/app.js`, `js/formulas.js`, `sw.js`,
   `scripts/validar-banco.mjs`.
 
@@ -72,12 +72,13 @@ Rama `main`, carpeta raíz, en GitHub Pages.
 
 ## Pendiente / ideas
 
-- Se comprobó la portada con Chrome headless: muestra los 195 ejercicios, el
+- Se comprobó la portada con Chrome headless: muestra los 247 ejercicios, el
   curso por defecto (1º ESO) y 0 errores de KaTeX. No se ha hecho una revisión
-  visual completa ni se ha probado `tools/audit.html`; recomendable probar con
-  `npm run serve` en escritorio y móvil.
-- Ampliar el banco (por ejemplo, más ejercicios por bloque en 1º y más nivel
-  «Reto» en 1º/2º) y variar la posición de la correcta al añadir.
+  visual completa; recomendable probar con `npm run serve` en escritorio y móvil.
+- El banco incluye 52 ejercicios nuevos tipo prueba y con tono desenfadado,
+  con pista, truco y error típico propios, y cubre huecos del temario
+  (fracciones, coordenadas, IVA, esfera, prismas y pirámides, inecuación de
+  2º grado, contingencia, logarítmica, ecuación trigonométrica y circunferencia).
 - Separar Matemáticas A/B de 4º ESO si se quiere distinguir itinerarios.
 - Generador del banco: se usó un script temporal en `/tmp/eso` (no está en el
   repositorio). Para trazabilidad, conviene crear en `scripts/` una herramienta

@@ -407,6 +407,124 @@
     ],
     "truco": "Comprueba la diferencia o el cociente entre términos consecutivos.",
     "errorTipico": "Confundir la razón con el primer término o usar n en vez de n−1."
+  },
+  {
+    "id": "4e-num-10",
+    "materia": "4eso",
+    "bloque": "numeros",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Logaritmos: enciende motores",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Calcula sin calculadora. Sí, se puede.",
+    "pista": "Pregúntate: ¿a qué número hay que elevar la base para que dé ese resultado?",
+    "partes": [
+      {
+        "etiqueta": "a) $\\log_2 8$",
+        "opciones": [
+          "2",
+          "4",
+          "3",
+          "8"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "b) $\\log_{10} 1000$",
+        "opciones": [
+          "2",
+          "10",
+          "100",
+          "3"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "c) $\\log_a 1$",
+        "opciones": [
+          "0",
+          "1",
+          "$a$",
+          "No existe"
+        ],
+        "correcta": 0
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$2^3=8$, así que $\\log_2 8=3$."
+      },
+      {
+        "t": "b",
+        "d": "$10^3=1000$, así que $\\log_{10}1000=3$."
+      },
+      {
+        "t": "c",
+        "d": "Cualquier base elevada a $0$ da $1$: $\\log_a1=0$."
+      }
+    ],
+    "truco": "$\\log_b x$ es el exponente al que elevas $b$ para obtener $x$.",
+    "errorTipico": "Confundir base con resultado o pensar que $\\log 1$ no existe."
+  },
+  {
+    "id": "4e-tri-06",
+    "materia": "4eso",
+    "bloque": "trigonometria",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Trigonometría de bolsillo",
+    "fuente": "LOMLOE · Matemáticas 4º ESO (adaptado)",
+    "enunciado": "Triángulo rectángulo con hipotenusa $10$ y un ángulo de $30^\\circ$.",
+    "pista": "SOH-CAH-TOA: seno = opuesto/hipotenusa, coseno = contiguo/hipotenusa, tangente = opuesto/contiguo.",
+    "partes": [
+      {
+        "etiqueta": "a) $\\operatorname{sen} 30^\\circ$",
+        "opciones": [
+          "$\\frac{\\sqrt2}{2}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{\\sqrt3}{2}$",
+          "1"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "b) Cateto opuesto al ángulo de $30^\\circ$",
+        "opciones": [
+          "$5\\sqrt3$",
+          "10",
+          "5",
+          "3"
+        ],
+        "correcta": 2
+      },
+      {
+        "etiqueta": "c) Cateto contiguo al ángulo de $30^\\circ$",
+        "opciones": [
+          "5",
+          "10",
+          "$\\frac{10}{\\sqrt3}$",
+          "$5\\sqrt3$"
+        ],
+        "correcta": 3
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$\\operatorname{sen}30^\\circ=\\frac12$."
+      },
+      {
+        "t": "b",
+        "d": "Opuesto $=10\\cdot\\operatorname{sen}30^\\circ=10\\cdot\\frac12=5$."
+      },
+      {
+        "t": "c",
+        "d": "Contiguo $=10\\cdot\\cos30^\\circ=10\\cdot\\frac{\\sqrt3}{2}=5\\sqrt3$."
+      }
+    ],
+    "truco": "Dibuja el triángulo y etiqueta opuesto, contiguo e hipotenusa antes de calcular.",
+    "errorTipico": "Cambiar opuesto por contiguo o usar el ángulo en radianes sin querer."
   }
 ]
   );

@@ -1025,6 +1025,187 @@
     ],
     "truco": "Escribe el espacio muestral o calcula el suceso contrario si es más corto.",
     "errorTipico": "Contar dos veces los casos favorables o aplicar Laplace con sucesos que no son equiprobables."
+  },
+  {
+    "id": "1e-num-13",
+    "materia": "1eso",
+    "bloque": "numeros",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Divisibilidad: examen sorpresa",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "En el examen sorpresa de hoy toca mcm, mcd y divisores. Calienta dedos.",
+    "pista": "Piensa en los factores comunes. El mcm es un múltiplo (más grande); el mcd, un divisor (más pequeño).",
+    "partes": [
+      {
+        "etiqueta": "a) $\\operatorname{mcm}(15,20)$",
+        "opciones": [
+          "60",
+          "30",
+          "120",
+          "300"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "b) $\\operatorname{mcd}(15,20)$",
+        "opciones": [
+          "1",
+          "5",
+          "10",
+          "15"
+        ],
+        "correcta": 1
+      },
+      {
+        "etiqueta": "c) Número de divisores de $18$",
+        "opciones": [
+          "4",
+          "5",
+          "6",
+          "8"
+        ],
+        "correcta": 2
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Factoriza",
+        "d": "$15=3\\cdot 5$ y $20=2^2\\cdot 5$."
+      },
+      {
+        "t": "MCM",
+        "d": "Factores comunes y no comunes al mayor exponente: $2^2\\cdot 3\\cdot 5=60$."
+      },
+      {
+        "t": "MCD",
+        "d": "Factores comunes al menor exponente: $5$."
+      },
+      {
+        "t": "Divisores de 18",
+        "d": "$18=2\\cdot 3^2$, así que hay $(1+1)(2+1)=6$ divisores."
+      }
+    ],
+    "truco": "Antes de calcular, pregunta: ¿me piden múltiplo o divisor? El mcm nunca es menor que el mayor de los números.",
+    "errorTipico": "Cambiar mcm por mcd o contar los divisores sin sumar $1$ a los exponentes."
+  },
+  {
+    "id": "1e-geo-09",
+    "materia": "1eso",
+    "bloque": "geometria",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Ángulos de examen",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "Tres preguntas de ángulos que caen casi siempre. No las falles.",
+    "pista": "Complementarios suman $90^\\circ$; suplementarios, $180^\\circ$. Y un triángulo siempre suma $180^\\circ$.",
+    "partes": [
+      {
+        "etiqueta": "a) Complementario de $35^\\circ$",
+        "opciones": [
+          "65",
+          "145",
+          "35",
+          "55"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Suplementario de $120^\\circ$",
+        "opciones": [
+          "60",
+          "30",
+          "70",
+          "240"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) Tercer ángulo si los otros dos miden $50^\\circ$ y $60^\\circ$",
+        "opciones": [
+          "60",
+          "70",
+          "80",
+          "170"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "Complementario",
+        "d": "$90-35=55^\\circ$."
+      },
+      {
+        "t": "Suplementario",
+        "d": "$180-120=60^\\circ$."
+      },
+      {
+        "t": "Triángulo",
+        "d": "$180-50-60=70^\\circ$."
+      }
+    ],
+    "truco": "Piensa en parejas: 90 para complementarios y 180 para suplementarios. Y no te lies: la suma del triángulo también es 180.",
+    "errorTipico": "Confundir complementario con suplementario o restar de $360$ sin motivo."
+  },
+  {
+    "id": "1e-geo-11",
+    "materia": "1eso",
+    "bloque": "geometria",
+    "nivel": 1,
+    "tipo": "opcion",
+    "titulo": "Coordenadas: encuentra el tesoro",
+    "fuente": "LOMLOE · Matemáticas 1º ESO (adaptado)",
+    "enunciado": "Preguntas fáciles del plano cartesiano. No las regales.",
+    "pista": "Cuadrantes: I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$. Si una coordenada es $0$, el punto está en un eje.",
+    "partes": [
+      {
+        "etiqueta": "a) Cuadrante de $(3,-2)$",
+        "opciones": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "correcta": 3
+      },
+      {
+        "etiqueta": "b) Cuadrante de $(-1,4)$",
+        "opciones": [
+          "II",
+          "I",
+          "III",
+          "IV"
+        ],
+        "correcta": 0
+      },
+      {
+        "etiqueta": "c) ¿Dónde está el punto $(0,-5)$?",
+        "opciones": [
+          "Eje X",
+          "Eje Y",
+          "Origen",
+          "Cuadrante III"
+        ],
+        "correcta": 1
+      }
+    ],
+    "solucion": [
+      {
+        "t": "a",
+        "d": "$x>0$, $y<0$: cuadrante IV."
+      },
+      {
+        "t": "b",
+        "d": "$x<0$, $y>0$: cuadrante II."
+      },
+      {
+        "t": "c",
+        "d": "La $x=0$: está sobre el eje Y."
+      }
+    ],
+    "truco": "Cuadrantes en orden antihorario desde arriba a la derecha. Y si una coordenada vale $0$, el punto está en un eje.",
+    "errorTipico": "Contar los cuadrantes en sentido horario o creer que un punto con $x=0$ está en el eje X."
   }
 ]
   );
