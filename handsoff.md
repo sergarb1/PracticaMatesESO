@@ -1,0 +1,91 @@
+# handsoff · ESO Mates
+
+Traspaso técnico y estado del proyecto. Fecha: 22 de diciembre de 2026.
+
+## Qué es
+
+App estática (HTML + CSS + JS clásico, sin build ni backend) para practicar
+Matemáticas de 1º a 4º de ESO. Es un proyecto hermano de **PAU Mates CV**
+(`sergarb1/PracticaMatesPAU`), con la misma base técnica, adaptado a los
+saberes básicos de la LOMLOE.
+
+Ubicación local: `~/Desktop/PracticaMatesESO` (repositorio git local; sin
+remoto configurado en GitHub).
+
+## Estado actual
+
+- **195 ejercicios · 388 apartados · 12 archivos de datos**:
+  - 1º ESO: 44 ejercicios · 82 apartados · 6 bloques
+  - 2º ESO: 49 ejercicios · 98 apartados · 7 bloques
+  - 3º ESO: 50 ejercicios · 106 apartados · 7 bloques
+  - 4º ESO: 52 ejercicios · 102 apartados · 8 bloques
+- Niveles de dificultad internos: 1 Básico, 2 Medio, 3 Reto.
+- Posición de la correcta equilibrada: 99/97/96/96.
+- Vistas: Entrenar, Pasos, Simulacro (60 min), Formulario, Guía, Progreso.
+- PWA offline con KaTeX local (`VERSION = 'v1.0.0'` en `sw.js`).
+- `npm run validate` → **Todo correcto.**
+- `node scripts/verificar-latex.mjs` → **2071 fórmulas · 0 errores.**
+- `node --check` correcto en `js/app.js`, `js/formulas.js`, `sw.js`,
+  `scripts/validar-banco.mjs`.
+
+## Archivos clave
+
+- `index.html`: shell; carga KaTeX, `js/formulas.js`, los 12 archivos de datos
+  (en orden 1eso → 4eso, nivel 1 → 3) y `js/app.js`.
+- `js/app.js`: motor. Define `MATERIAS` (4 cursos con sus bloques), `BLOQUES`
+  (9), `NIVELES`, `Store` (localStorage `esomates.*`), vistas y simulacro.
+  `definicionesSimulacro(materia)` agrupa los bloques de cada curso en 4
+  secciones de 2,5 puntos.
+- `js/formulas.js`: `window.ESO_FORMULAS`, un array de grupos por bloque para
+  cada curso.
+- `js/data/<curso>/nivel-N.js`: banco. Cada archivo ejecuta
+  `window.ESO_DATA = window.ESO_DATA || { ejercicios: [] }` y hace
+  `window.ESO_DATA.ejercicios.push(...[...])`.
+- `scripts/validar-banco.mjs`: validador propio de ESO Mates. Comprueba
+  estructura, ids con prefijo, coherencia curso/nivel/archivo, 4 opciones por
+  apartado, recursos de `APP_SHELL`, que los datos estén en `index.html` y
+  `sw.js`, y el equilibrio de la correcta.
+- `scripts/verificar-latex.mjs`: renderiza con KaTeX todas las fórmulas.
+- `tools/audit.html`: auditoría interactiva; usa `ESO_DATA` y `ARCHIVOS` con
+  los 12 archivos.
+- `sw.js`: precachea shell, banco y KaTeX; `CACHE = 'eso-mates-' + VERSION`.
+
+## Banco: resumen por curso y bloque
+
+| Curso | Números | Álgebra | Medida | Geometría | Funciones | Estadística | Probabilidad | Sucesiones | Trigonometría |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1º ESO | 12 | 9 | 4 | 8 | — | 6 | 5 | — | — |
+| 2º ESO | 11 | 9 | 4 | 9 | 5 | 6 | 5 | — | — |
+| 3º ESO | 11 | 10 | — | 8 | 6 | 6 | 5 | 4 | — |
+| 4º ESO | 9 | 9 | — | 8 | 7 | 6 | 5 | 3 | 5 |
+
+## Cómo seguir
+
+1. Para añadir ejercicios, usa `js/data/<curso>/nivel-<N>.js` con el esquema de
+   `js/data/README.md`. Comprueba los cálculos con SymPy/Python antes de fijar
+   la opción correcta y los distractores.
+2. Valida con `npm run validate` y `node scripts/verificar-latex.mjs`.
+3. Si añades archivos o recursos cacheados, actualiza `index.html`, `sw.js`
+   (sube `VERSION`), validador y auditoría.
+4. Prueba la app con `npm run serve` en `http://localhost:8080`.
+
+## Pendiente / ideas
+
+- No se ha abierto la app en un navegador para revisar visualmente los cambios
+  (solo validación de datos, KaTeX y sintaxis). Recomendable probar con
+  `npm run serve` en escritorio y móvil.
+- Ampliar el banco (por ejemplo, más ejercicios por bloque en 1º y más nivel
+  «Reto» en 1º/2º) y variar la posición de la correcta al añadir.
+- Separar Matemáticas A/B de 4º ESO si se quiere distinguir itinerarios.
+- Generador del banco: se usó un script temporal en `/tmp/eso` (no está en el
+  repositorio). Para trazabilidad, conviene crear en `scripts/` una herramienta
+  de ampliación similar a las de PAU Mates CV.
+- Cuando el usuario cree el remoto en GitHub, publicar con GitHub Pages
+  (rama `main`, raíz) y actualizar `README.md`.
+
+## Reglas
+
+- No añadir atribución de asistentes ni `Co-Authored-By` de herramientas en
+  commits; firmar solo como la autora.
+- No hacer `git push` sin petición explícita.
+- Mantener rutas relativas `./` y no añadir dependencias npm.

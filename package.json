@@ -1,0 +1,20 @@
+{
+  "name": "practica-mates-eso",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practica Matemáticas de 1º a 4º de ESO. PWA sin backend, alineada con la LOMLOE.",
+  "author": "El Círculo de las Mates",
+  "scripts": {
+    "serve": "python -m http.server 8080",
+    "validate": "node scripts/validar-banco.mjs",
+    "latex": "node scripts/verificar-latex.mjs"
+  },
+  "keywords": [
+    "eso",
+    "matematicas",
+    "lomloe",
+    "secundaria",
+    "pwa"
+  ],
+  "license": "MIT"
+}
